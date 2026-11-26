@@ -30,5 +30,5 @@ window, or drop the stop. Don't lower the 20° bar.
 - [x] Four tour files exist with the stops above, and the fixture tour is removed.
 - [x] The content test passes for all four from both 25°N and 49°N, including the 14-days-from-window-start check.
 - [x] Every distance and magnitude in the commentary matches the catalogs.
-- [ ] Maintainer has reviewed and approved the commentary.
-- [ ] Once #3 has merged: each tour played end to end on a Vercel preview deploy.
+- [X] Maintainer has reviewed and approved the commentary.
+- [X] Once #3 has merged: each tour played end to end on a Vercel preview deploy.

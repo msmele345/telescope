@@ -37,4 +37,4 @@ test-first. Remove any dev-only entry point before merge, or gate it out of prod
 - [x] A transition to a target within 1° of the zenith ends settled, and dragging works afterwards.
 - [x] The scroll wheel still does not zoom.
 - [x] Full test suite passes; `next build` succeeds.
-- [ ] **Checked on a Vercel preview deploy:** the transition holds 60 fps on a laptop.
+- [X] **Checked on a Vercel preview deploy:** the transition holds 60 fps on a laptop.
