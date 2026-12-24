@@ -2,7 +2,7 @@
 
 > Status: ready for implementation.
 > Planned alongside two AI features ("Ask the sky", "What's up tonight") that were deferred —
-> see *Future considerations* in `CONTEXT.md`.
+> see `plans/deferred-ai-features.md`.
 
 ## Problem Statement
 
@@ -119,7 +119,7 @@ means adding one file and nothing else. The draft PRs are therefore pure content
 
 This spec covers lesson discovery and lesson drafting only. "Ask the sky" and "What's up
 tonight" were planned in the same session and deferred; their decisions so far are recorded in
-`CONTEXT.md`.
+`plans/deferred-ai-features.md`.
 
 ### Lesson discovery (prefactor)
 
@@ -312,7 +312,7 @@ itself is verified by human review, not by automated tests.
 
 ## Out of Scope
 
-- **"Ask the sky" and "What's up tonight".** Deferred on cost; see `CONTEXT.md`.
+- **"Ask the sky" and "What's up tonight".** Deferred on cost; see `plans/deferred-ai-features.md`.
 - **Rewriting or re-styling the 15 handwritten lessons.** They are the style reference and are
   never touched by the script.
 - **Running drafting in CI, the build, or on a schedule.** A one-off manual run.

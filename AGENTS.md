@@ -1,5 +1,5 @@
 ###
-Project Context and Glossary: `CONTEXT.md` (read this first)
+Glossary: `GLOSSARY.md` (read this first)
 
 # Project Overview and Plan:
 Read these on demand — they are long, so they are not auto-loaded:
@@ -9,6 +9,8 @@ Read these on demand — they are long, so they are not auto-loaded:
 - `plans/v2-lightweight-auth.md` — the auth refactor. Read it before
   touching anything auth-, session-, login-, or email-related.
 - `plans/v4-guided-tours.md` — the next major feature. **This work is active**
+- `plans/deferred-ai-features.md` — "Ask the sky" and "What's up tonight", deferred on cost. Each needs
+  its own spec before work starts.
 
 # Run Commands:
 - npm run env:pull  # pulls the Development env into .env.local, then appends scripts/env-aliases.sh

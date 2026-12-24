@@ -74,7 +74,7 @@ The same player is designed to run a generated "Tonight's tour" later (see *Futu
 
 ### Glossary
 
-See `CONTEXT.md`: **Tour**, **Stop**, **Tour window**, **Tour time**.
+See `GLOSSARY.md`: **Tour**, **Stop**, **Tour window**, **Tour time**.
 
 ### The tour file
 
